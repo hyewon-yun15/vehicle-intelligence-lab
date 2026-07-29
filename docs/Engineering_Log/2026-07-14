@@ -1,0 +1,90 @@
+# Engineering Log
+
+---
+
+# Day 1 | 2026-07-14
+
+## Today's Goal
+-프로젝트 개발 환경 구축
+-Git/Github 연동
+-프로젝트 저장소 생성
+
+---
+
+## What I Did
+
+### 1. Development Environment Setup
+-VS Code 프로젝트 생성
+-Git 저장소 초기화 ('git init')
+-GitHub Repository 생성
+-GitHub와 로컬 프로젝트 연동
+-첫 Commit 및 Push 완료
+
+### 2. Project Structure Design
+프로젝트의 기본 디렉터리 구조 설계함.
+...
+Vehicle-Intelligence-Lab
+│
+├── README.md
+├── docs
+│   ├── Architecture
+│   ├── Meeting_Notes
+│   ├── Engineering_Log
+│   └── Proposal
+│
+├── research
+│   ├── Companies
+│   ├── Industry
+│   ├── Papers
+│   └── Problem_Notebook
+│
+├── project
+├── data
+├── code
+└── portfolio
+```
+
+### 3. GitHub Repository
+Repository Name
+vehicle-intelligence-lab
+첫번째 commit 완료
+,,,
+initial project structure
+,,,
+
+---
+
+## Problem Encountered
+- VS Code의 Compact Folders 기능 때문에 폴더 구조가 중첩되어 보였다.
+- Git은 빈 폴더를 추적하지 않는다는 사실을 알게 되었다.
+- README를 수정한 후에는 다시 'git add .'를 해야 한다는 것을 배웠다.
+
+---
+
+## What I Learned
+오늘 Git의 기본 흐름을 직접 경험하였다.
+,,,
+git init 
+   ↓
+git add
+   ↓
+git commit
+   ↓
+git push
+,,,
+
+또한 GitHub Repository와 로컬 프로젝트를 연결하는 과정을 이해하였다.
+
+---
+
+## Next Goal (Day 2)
+- 프로젝트 기획서(proposal_v0.1)작성
+- 자동차 산업 문제 정의
+- 프로젝트 목표 및 범위 설정
+- SDV(Software Defined Vehicle)와 예지보전(Predictive Maintenance) 관련 자료 조사 시작
+
+---
+
+## Personal Reflection 
+오늘은 단순히 Git을 배우는 것이 아니라 프로젝트를 시작하는 방법을 배운 하루였다.
+앞으로 이 저장소를 꾸준히 성장시켜 자동차.모빌리티 AI 분야 취업을 위한 대표 포트폴리오로 발전시키는 것이 목표이다.
