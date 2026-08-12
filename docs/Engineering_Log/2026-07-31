@@ -1,0 +1,33 @@
+## Day 4 - Hyundai Mobis Research
+
+### Date
+2026-07-31
+
+### Objective
+현대모비스의 ADAS 및 차량 전장/소프트웨어 기술을 조사하고 AI 프로젝트로 연결할 수 있는 문제를 탐색한다.
+
+### Research
+- ADAS
+- Radar
+- In-Cabin Sensing
+- Safety
+- Software
+- SDV
+- Connectivity
+- E/E Architecture
+
+### Key Findings
+1. 차량의 센서 및 전자장치가 다양해지고 있다.
+2. ADAS와 안전 시스템의 중요성이 증가하고 있다.
+3. 차량 소프트웨어와 SDV의 중요성이 커지고 있다.
+4. 복잡해지는 E/E Architecture를 통합적으로 관리할 필요성이 있다.
+
+### Problem Observation
+ADAS 및 차량 안전 시스템은 이상 징후를 탐지하고
+사고를 방지하는 것을 목적으로 하지만,
+공개된 기업 자료만으로는 어떤 기준으로 정상과 이상을
+판단하는지, 실제 어떤 데이터를 활용하는지 확인하기 어려웠다.
+
+### Next Question
+차량 이상 탐지 연구에서는 정상과 이상을 어떤 기준으로 정의하며,
+실제로 사용할 수 있는 차량 데이터는 무엇이 있는가?
